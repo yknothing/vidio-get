@@ -474,6 +474,8 @@ If you are seeking to report an issue or contribute, please make sure to read [t
 
 This software is distributed under the [MIT license](https://raw.github.com/soimort/you-get/master/LICENSE.txt).
 
+This repository is a fork of [soimort/you-get](https://github.com/soimort/you-get). The upstream material remains under the MIT license, and the upstream license text and copyright notices are kept verbatim in [LICENSE.txt](LICENSE.txt). Modifications and additions in this fork owned by yknothing are licensed under the MIT + NO CLAUDE License (MITNC-1.0), which is included in the same LICENSE.txt file.
+
 In particular, please be aware that
 
 > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
